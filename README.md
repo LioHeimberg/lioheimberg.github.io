@@ -1,2 +1,3 @@
 # lioheimberg.github.io
-this is a test
+
+this was a test calculator site i did for showing my friend.
